@@ -1,2 +1,2 @@
 # linear-regression-petal-length
-# NAME : ALLA TALBI
+# FULL NAME : ALLA TALBI
